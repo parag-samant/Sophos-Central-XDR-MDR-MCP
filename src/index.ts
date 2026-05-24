@@ -47,13 +47,13 @@ async function main() {
   registerAuthTools(server);              // 2 tools: authenticate, whoami
 
   // === Partner & Organization ===
-  registerPartnerTools(server);           // 15 tools: tenants, admins, roles, billing, permission sets
+  registerPartnerTools(server);           // 17 tools: tenants, admins, roles, billing, permission sets
   registerOrganizationTools(server);      // 2 tools: org tenants (for org-type accounts)
 
   // === Endpoint Management ===
-  registerEndpointTools(server);          // 10 tools: endpoints, isolation, tamper, scans
+  registerEndpointTools(server);          // 14 tools: endpoints, isolation, tamper, scans, peripherals
   registerGroupTools(server);             // 8 tools: endpoint groups CRUD + members
-  registerPolicyTools(server);            // 5 tools: policies CRUD
+  registerPolicyTools(server);            // 6 tools: policies CRUD + clone
 
   // === Alerts & Detections ===
   registerAlertTools(server);             // 4 tools: alerts, actions
@@ -61,27 +61,27 @@ async function main() {
 
   // === SIEM & XDR ===
   registerSiemTools(server);              // 2 tools: SIEM events/alerts
-  registerXdrTools(server);               // 6 tools: XDR queries + categories
+  registerXdrTools(server);               // 7 tools: XDR queries, categories, runs
   registerLiveDiscoverTools(server);      // 9 tools: Live Discover queries + saved queries + categories
 
   // === Security Settings ===
   registerSettingsTools(server);          // 14 tools: tamper, exclusions, web control, tags
   registerAllowedBlockedTools(server);    // 9 tools: allowed/blocked items
   registerExploitMitigationTools(server); // 4 tools: exploit mitigation
-  registerIpsExclusionTools(server);      // 8 tools: IPS + isolation exclusions
+  registerIpsExclusionTools(server);      // 10 tools: IPS + isolation exclusions
 
   // === Infrastructure ===
-  registerFirewallTools(server);          // 12 tools: firewall CRUD, groups, firmware
+  registerFirewallTools(server);          // 14 tools: firewall CRUD, groups, firmware, sync
   registerDnsProtectionTools(server);     // 15 tools: DNS protection
 
   // === Email & Directory ===
-  registerEmailTools(server);             // 10 tools: quarantine, mailboxes, clawback
-  registerDirectoryTools(server);         // 11 tools: directory users/groups full CRUD
+  registerEmailTools(server);             // 15 tools: quarantine, mailboxes, clawback, preview
+  registerDirectoryTools(server);         // 12 tools: directory users/groups full CRUD
 
   // === Admin & Governance ===
-  registerTenantAdminTools(server);       // 10 tools: tenant admins, roles, assignments
+  registerTenantAdminTools(server);       // 12 tools: tenant admins, roles, assignments, permissions
   registerAccountHealthTools(server);     // 3 tools: account health check
-  registerCasesTools(server);             // 4 tools: investigations/cases
+  registerCasesTools(server);             // 9 tools: investigations/cases, detections, MITRE
 
   // === Software ===
   registerSoftwareTools(server);          // 2 tools: downloads, packages
